@@ -48,11 +48,13 @@ The calibrated model yields the following results. First, MP plays a significant
 **Market Interdependence through Shared Exporters**\\
 with Daisy Chen Sun and [Rui Zhang](https://sites.google.com/view/rayzhangrui23/home?authuser=0)
 
+<!-- 
 **Misallocated Innovation Subsidies in Space​**\\
 with [Ningyuan Jia](https://site.uibe.edu.cn/actionszdw/ViewTeacher.aspx?NewsID=1052&TypeName=%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E5%AD%A6%E7%B3%BB), [Wei Xiang](https://sites.google.com/view/wei-xiang) and [Weizhe Wang](https://weizhewang.weebly.com/)
-
+-->
+<!-- 
 **The Imitation Margin and Optimal Innovation Policy**\\
 with [Ningyuan Jia](https://site.uibe.edu.cn/actionszdw/ViewTeacher.aspx?NewsID=1052&TypeName=%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E5%AD%A6%E7%B3%BB), [Wei Xiang](https://sites.google.com/view/wei-xiang) and [Weizhe Wang](https://weizhewang.weebly.com/)
+ -->
 
-
-
+ 
